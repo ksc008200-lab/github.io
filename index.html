@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>내 쇼핑 채널 | 쇼핑 큐레이션</title>
+<meta property="og:title" content="내 쇼핑 채널">
+<meta property="og:description" content="꿀템만 골라 소개합니다.">
+<meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","맑은 고딕",sans-serif;
+     background:linear-gradient(180deg,#fafafa 0%,#f0f0f0 100%);
+     min-height:100vh;padding:24px 16px 80px;color:#222;line-height:1.5}
+.container{max-width:480px;margin:0 auto}
+.profile{text-align:center;margin-bottom:28px}
+.profile-emoji{font-size:64px;line-height:1;margin-bottom:12px;display:inline-block;
+                width:88px;height:88px;background:#fff;border-radius:50%;
+                line-height:88px;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.profile-name{font-size:22px;font-weight:700;margin-bottom:4px}
+.profile-handle{font-size:13px;color:#888;margin-bottom:10px}
+.profile-bio{font-size:14px;color:#555;padding:0 24px}
+.cards{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.card{display:block;background:#fff;border-radius:14px;padding:16px 18px;
+       text-decoration:none;color:#222;box-shadow:0 2px 8px rgba(0,0,0,0.06);
+       transition:transform .15s,box-shadow .15s;border:1px solid #eee}
+.card:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,0.1);
+             border-color:#FF336633}
+.card:active{transform:translateY(0)}
+.card-meta{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.plat{font-size:14px}
+.cat{font-size:11px;background:#f3f3f3;padding:2px 8px;border-radius:10px;
+      color:#666;font-weight:600}
+.card-title{font-size:15px;font-weight:600;line-height:1.4;margin-bottom:10px;color:#222}
+.card-cta{font-size:12px;color:#FF3366;font-weight:700}
+.empty{text-align:center;padding:40px 20px;color:#999;font-size:14px;
+       background:#fff;border-radius:14px;border:1px dashed #ddd}
+.social{text-align:center;margin-top:36px;font-size:13px}
+.social a{color:#666;text-decoration:none;margin:0 4px}
+.social a:hover{color:#FF3366}
+.disclosure{font-size:11px;color:#999;text-align:center;margin-top:24px;
+             padding:0 20px;line-height:1.6}
+.footer-brand{text-align:center;font-size:11px;color:#bbb;margin-top:32px}
+@media (max-width:380px){
+  body{padding:16px 12px 60px}
+  .card{padding:14px 16px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="profile">
+    <div class="profile-emoji">🛍</div>
+    <div class="profile-name">내 쇼핑 채널</div>
+    <div class="profile-handle">@myshop</div>
+    <div class="profile-bio">꿀템만 골라 소개합니다.</div>
+  </div>
+  <div class="cards"><div class="empty">아직 등록된 상품이 없습니다.</div>
+  </div>
+  
+  <div class="disclosure">이 페이지는 쿠팡파트너스 등 어필리에이트 활동의 일환으로 수수료를 제공받습니다.</div>
+  <div class="footer-brand">made with 쇼핑쇼츠 자동화 솔루션</div>
+</div>
+</body>
+</html>
